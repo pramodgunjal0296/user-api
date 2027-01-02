@@ -6,18 +6,15 @@ import com.pramod.user_api.mappers.ProductMapper;
 import com.pramod.user_api.repositories.CategoryRepository;
 import com.pramod.user_api.repositories.ProductRepository;
 import lombok.AllArgsConstructor;
-import lombok.NoArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
 import org.springframework.web.util.UriComponentsBuilder;
-
 import java.util.List;
 
 @AllArgsConstructor
-
 @RestController
 @RequestMapping("/products")
 public class ProductController {
@@ -91,6 +88,4 @@ public class ProductController {
         productRepository.delete(existingProduct);
         return ResponseEntity.noContent().build();
     }
-
-
 }

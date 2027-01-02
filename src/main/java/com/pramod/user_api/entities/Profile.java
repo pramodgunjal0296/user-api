@@ -1,10 +1,15 @@
 package com.pramod.user_api.entities;
 
 import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 
 @Data
-
+@Entity
+@NoArgsConstructor
+@AllArgsConstructor
+@Table(name= "profiles")
 public class Profile {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

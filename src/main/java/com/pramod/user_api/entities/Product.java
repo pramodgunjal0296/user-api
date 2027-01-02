@@ -1,3 +1,4 @@
+
 package com.pramod.user_api.entities;
 
 import jakarta.persistence.*;
@@ -16,7 +17,7 @@ public class Product {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Byte id;
+    private Long id;
 
     private String name;
 

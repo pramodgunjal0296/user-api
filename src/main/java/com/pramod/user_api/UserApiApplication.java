@@ -11,7 +11,7 @@ public class UserApiApplication {
 	public static void main(String[] args) {
 		ApplicationContext context = SpringApplication.run(UserApiApplication.class, args);
 		var service = context.getBean(UserService.class);
-		service.fetchAddress();
+		service.showEntityStates();
 	}
 
 }
